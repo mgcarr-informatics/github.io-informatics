@@ -1,0 +1,220 @@
+/* General Website Styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #faf6f3;
+    color: #46383e;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.8;
+}
+
+/* Header */
+
+header {
+    background: linear-gradient(135deg, #f4e1e8, #e7bfce);
+    text-align: center;
+    padding: 65px 25px;
+    border-bottom: 4px solid #682e46;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    color: #682e46;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #86576a;
+    font-size: 18px;
+    font-style: italic;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #682e46;
+    padding: 15px;
+    border-radius: 30px;
+    max-width: 350px;
+    margin: 25px auto 0;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    color: #efbfd1;
+}
+
+/* Main Content */
+
+main, .my-work {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 25px;
+}
+
+/* Headings */
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    color: #682e46;
+}
+
+main h1 {
+    font-size: 38px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+h2 {
+    font-size: 28px;
+    border-bottom: 2px solid #e7bfce;
+    padding-bottom: 12px;
+}
+
+h3 {
+    font-size: 22px;
+    margin-top: 30px;
+}
+
+/* Project Cards */
+
+.work-card {
+    background-color: white;
+    padding: 35px;
+    margin-bottom: 35px;
+    border: 1px solid #ead7df;
+    border-left: 5px solid #b87890;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(104, 46, 70, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.work-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(104, 46, 70, 0.15);
+}
+
+/* Images and Graphs */
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 12px;
+    border: 1px solid #ead7df;
+}
+
+/* Embedded Projects */
+
+iframe {
+    display: block;
+    max-width: 100%;
+    margin: 25px auto;
+    border: 2px solid #ead7df;
+    border-radius: 12px;
+}
+
+/* Links */
+
+a {
+    color: #92556a;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #682e46;
+    text-decoration: underline;
+}
+
+.work-card p a {
+    display: inline-block;
+    background-color: #682e46;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 25px;
+    transition: background-color 0.3s;
+}
+
+.work-card p a:hover {
+    background-color: #b87890;
+    text-decoration: none;
+}
+
+/* Closing Reflection */
+
+.reflection {
+    background: linear-gradient(135deg, #f4e1e8, #fdf5f8);
+    border: 1px solid #e7bfce;
+    border-radius: 18px;
+    padding: 35px;
+    margin-top: 40px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #682e46;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* Mobile Friendly Layout */
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 32px;
+    }
+
+    main, .my-work {
+        padding: 15px;
+    }
+
+    .work-card, .reflection {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+}
+display: inline-block;
+    background-color: #682e46;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 30px;
+    margin-top: 15px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.portfolio-button:hover {
+    background-color: #b87890;
+    color: white;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+}
